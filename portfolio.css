@@ -126,13 +126,13 @@ header {
 .cv {
     background-color: purple;
     border-radius: 10px;
-    padding: 5px;
+    padding: 6px;
 }
 
 .contact {
     border-radius: 8px;
     border: 1px solid blue;
-    padding: 5px;
+    padding: 6px;
 }
 
 #social {
@@ -420,7 +420,7 @@ header {
 #skills {
     min-height: 50vh;
     background-color: #020A17;
-    padding: 100px 30px 30px 30px;
+    
 }
 
 #skills h2 {
