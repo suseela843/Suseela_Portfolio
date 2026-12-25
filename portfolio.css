@@ -420,7 +420,8 @@ header {
 #skills {
     min-height: 50vh;
     background-color: #020A17;
-    
+    padding: 100px 30px 30px 30px;
+    margin-top:-10px;
 }
 
 #skills h2 {
