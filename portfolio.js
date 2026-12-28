@@ -61,6 +61,22 @@ const skillobserver = new IntersectionObserver((entries) => {
 skillanime.forEach((element) => {
     skillobserver.observe(element)
 })
+const eduanime = document.querySelectorAll(".education-anime")
+const educationobserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("displayeduanimation")
+        }
+        else {
+            entry.target.classList.remove("displayeduanimation")
+        }
+    })
+}, {
+    threshold: 0.2
+})
+eduanime.forEach((element) => {
+    educationobserver.observe(element)
+})
 // contact animation
 const contacttanime = document.querySelectorAll(".conanimation")
 const conobserver = new IntersectionObserver((entries) => {
@@ -78,8 +94,8 @@ const conobserver = new IntersectionObserver((entries) => {
 contacttanime.forEach((element) => {
     conobserver.observe(element)
 })
-let form = document.querySelector("form")
-form.addEventListener("submit", function (event) {
-    event.preventDefault()
-})
+// let form = document.querySelector("form")
+// form.addEventListener("submit", function (event) {
+//     event.preventDefault()
+// })
 
